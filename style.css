@@ -103,6 +103,14 @@ a{color:inherit}
 .front{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:1.75rem}
 .front figure{border-radius:16px;overflow:hidden;border:4px solid var(--red);aspect-ratio:16/9;background:#eee}
 .front img{width:100%;height:100%;object-fit:cover;display:block}
+.hero-info{list-style:none;padding:0;margin:1.1rem 0 0;display:grid;gap:.35rem;font-size:1.15rem;font-weight:600}
+.hero-info li{display:flex;align-items:center;gap:.6rem}
+.hero-info li::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--red);box-shadow:0 0 0 3px rgba(255,255,255,.85);flex:none}
+.hero-info a{color:#fff;text-decoration:underline;text-underline-offset:3px}
+.cta.ghost{background:transparent;color:#fff;border:2px solid #fff;margin-left:.6rem}
+.cta.ghost:hover{background:rgba(255,255,255,.15)}
+.ic.ph{background:var(--red);font-size:.85rem}
+.ic.hr{background:var(--ink);font-size:.8rem}
 .where .cta{background:var(--red);color:#fff}
 .where .cta:hover{background:var(--red-deep)}
 footer{padding:1.2rem;text-align:center;background:var(--red-deep);font-size:.95rem}
